@@ -11,7 +11,7 @@ const config: Config = {
     extend: {
       fontFamily: {
         sans: ['var(--font-sans)', 'system-ui', 'sans-serif'],
-        display: ['var(--font-display)', 'Georgia', 'serif'],
+        display: ['var(--font-sans)', 'system-ui', 'sans-serif'],
         arabic: ['var(--font-arabic)', 'system-ui', 'sans-serif'],
       },
       borderRadius: {
@@ -21,13 +21,18 @@ const config: Config = {
       },
       colors: {
         ink: {
-          DEFAULT: '#090909',
+          DEFAULT: '#0A0A0A',
           soft: '#141414',
         },
+        brand: {
+          DEFAULT: '#F91922',
+          soft: '#FF3B43',
+          deep: '#C81219',
+        },
         gold: {
-          DEFAULT: '#C6A66B',
-          soft: '#D8BF94',
-          deep: '#A8873F',
+          DEFAULT: '#F91922',
+          soft: '#FF3B43',
+          deep: '#C81219',
         },
         silver: '#C7C9CC',
         background: 'hsl(var(--background))',
@@ -73,20 +78,12 @@ const config: Config = {
       },
       keyframes: {
         'accordion-down': {
-          from: {
-            height: '0',
-          },
-          to: {
-            height: 'var(--radix-accordion-content-height)',
-          },
+          from: { height: '0' },
+          to: { height: 'var(--radix-accordion-content-height)' },
         },
         'accordion-up': {
-          from: {
-            height: 'var(--radix-accordion-content-height)',
-          },
-          to: {
-            height: '0',
-          },
+          from: { height: 'var(--radix-accordion-content-height)' },
+          to: { height: '0' },
         },
       },
       animation: {
